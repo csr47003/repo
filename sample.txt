@@ -1,0 +1,3 @@
+this is sample file
+this is not useful
+git status
